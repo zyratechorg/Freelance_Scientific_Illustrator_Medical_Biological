@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | SciIllustrate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#000', darkBg: '#050505', lightBg: '#fcfcfc' },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Space Grotesk', 'sans-serif'], }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-lightBg text-slate-900 dark:bg-darkBg dark:text-slate-100 h-screen overflow-hidden flex">
+
+    <!-- Minimal Sidebar -->
+    <aside class="w-64 bg-slate-50 dark:bg-[#111] border-r border-slate-200 dark:border-white/5 flex flex-col z-20">
+        <div class="h-20 flex items-center px-8">
+            <a href="index.html" class="font-heading text-xl font-bold flex items-center gap-2">
+                <div class="w-4 h-4 bg-black dark:bg-white rounded-sm"></div> Admin
+            </a>
+        </div>
+        
+        <div class="p-4 flex-1">
+            <nav class="space-y-1">
+                <a href="#" class="flex items-center gap-3 px-4 py-2.5 bg-white dark:bg-[#222] rounded-lg text-sm font-semibold border border-slate-200 dark:border-white/5 shadow-sm">
+                    <i class="ph-fill ph-chart-line-up"></i> Overview
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-2.5 text-slate-500 hover:text-black dark:hover:text-white transition-colors text-sm font-medium">
+                    <i class="ph ph-kanban"></i> Projects
+                </a>
+                <a href="#" class="flex items-center gap-3 px-4 py-2.5 text-slate-500 hover:text-black dark:hover:text-white transition-colors text-sm font-medium">
+                    <i class="ph ph-users"></i> Clients
+                </a>
+            </nav>
+        </div>
+        <div class="p-6">
+            <button id="theme-toggle" class="text-slate-400 hover:text-black dark:hover:text-white transition-colors">
+                <i class="ph ph-moon dark:hidden block"></i>
+                <i class="ph ph-sun hidden dark:block"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 overflow-y-auto">
+        <header class="h-20 sticky top-0 z-10 flex items-center justify-between px-10 border-b border-slate-200 dark:border-white/5 bg-white/80 dark:bg-[#050505]/80 backdrop-blur-md">
+            <h1 class="text-xl font-heading font-bold">Studio Overview</h1>
+        </header>
+
+        <div class="p-10 max-w-6xl mx-auto space-y-8">
+            
+            <!-- Minimal Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white dark:bg-[#0a0a0a] rounded-xl p-6 border border-slate-200 dark:border-white/5">
+                    <p class="text-xs text-slate-400 font-bold tracking-widest uppercase mb-2">Active Projects</p>
+                    <h3 class="text-4xl font-heading font-bold">12</h3>
+                </div>
+                <div class="bg-white dark:bg-[#0a0a0a] rounded-xl p-6 border border-slate-200 dark:border-white/5">
+                    <p class="text-xs text-slate-400 font-bold tracking-widest uppercase mb-2">Pending Reviews</p>
+                    <h3 class="text-4xl font-heading font-bold">5</h3>
+                </div>
+                <div class="bg-white dark:bg-[#0a0a0a] rounded-xl p-6 border border-slate-200 dark:border-white/5">
+                    <p class="text-xs text-slate-400 font-bold tracking-widest uppercase mb-2">Revenue (MTD)</p>
+                    <h3 class="text-4xl font-heading font-bold">$14.2k</h3>
+                </div>
+            </div>
+
+            <!-- Clean Table -->
+            <div class="bg-white dark:bg-[#0a0a0a] rounded-xl border border-slate-200 dark:border-white/5 overflow-hidden">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="bg-slate-50 dark:bg-[#111] border-b border-slate-200 dark:border-white/5">
+                            <th class="px-6 py-4 font-bold text-xs uppercase tracking-wider text-slate-500">Project</th>
+                            <th class="px-6 py-4 font-bold text-xs uppercase tracking-wider text-slate-500">Client</th>
+                            <th class="px-6 py-4 font-bold text-xs uppercase tracking-wider text-slate-500">Stage</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 dark:divide-white/5">
+                        <tr class="hover:bg-slate-50 dark:hover:bg-[#111] transition-colors">
+                            <td class="px-6 py-4 font-medium">Mitochondrial Pathway Diagram</td>
+                            <td class="px-6 py-4 text-slate-500">Oxford Univ.</td>
+                            <td class="px-6 py-4"><span class="border border-slate-200 dark:border-slate-700 px-2 py-1 rounded text-xs font-bold">Sketch Review</span></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 dark:hover:bg-[#111] transition-colors">
+                            <td class="px-6 py-4 font-medium">Neurosurgery Guide Vol 2</td>
+                            <td class="px-6 py-4 text-slate-500">MedPress</td>
+                            <td class="px-6 py-4"><span class="border border-slate-200 dark:border-slate-700 px-2 py-1 rounded text-xs font-bold">Rendering</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

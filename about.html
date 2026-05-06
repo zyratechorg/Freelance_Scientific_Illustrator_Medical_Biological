@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | SciIllustrate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#06b6d4',
+                        darkBg: '#0f172a',
+                        lightBg: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-lightBg text-slate-800 dark:bg-darkBg dark:text-slate-200">
+    <nav class="fixed w-full z-50 glass border-b border-white/10 h-20 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 w-full flex justify-between items-center">
+            <a href="index.html" class="font-bold text-2xl text-primary">SciIllustrate</a>
+            <div class="space-x-4">
+                <a href="index.html" class="font-medium hover:text-primary">Home</a>
+                <a href="about.html" class="font-medium text-primary">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-32 pb-20 max-w-4xl mx-auto px-4 text-center">
+        <h1 class="text-5xl font-bold mb-6">Where Science Meets Art</h1>
+        <p class="text-xl text-slate-500 mb-12">I translate complex biological data into compelling visual narratives that drive understanding and secure funding.</p>
+        
+        <div class="text-left bg-white dark:bg-slate-900 p-8 rounded-3xl border border-slate-200 dark:border-white/5">
+            <h2 class="text-2xl font-bold mb-4">My Story</h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-4">With a Master's degree in Biomedical Illustration and over a decade of experience working alongside leading researchers at Johns Hopkins and the NIH, I bridge the critical gap between raw data and audience comprehension.</p>
+            <p class="text-slate-600 dark:text-slate-400">My work has been featured on the covers of Nature, Cell, and Science, helping authors stand out in the highly competitive world of academic publishing.</p>
+        </div>
+    </div>
+</body>
+</html>

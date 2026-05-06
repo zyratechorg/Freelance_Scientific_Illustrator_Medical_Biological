@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<!-- Removed default 'dark' class for a bright, clean default look -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SciIllustrate | High-Fidelity Scientific Illustration</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000', // stark black for light mode
+                        primaryDark: '#ffffff', // stark white for dark mode
+                        accent: '#3b82f6', // subtle blue accent
+                        darkBg: '#050505',
+                        lightBg: '#fcfcfc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-lightBg text-slate-900 dark:bg-darkBg dark:text-slate-100 transition-colors duration-400 selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black">
+
+    <!-- Minimalist Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-heading text-xl font-bold tracking-tight flex items-center gap-2">
+                        <div class="w-6 h-6 rounded-full bg-black dark:bg-white flex items-center justify-center">
+                            <div class="w-2 h-2 rounded-full bg-white dark:bg-black"></div>
+                        </div>
+                        <span>SciIllustrate</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-10 text-sm font-medium">
+                    <a href="index.html" class="text-black dark:text-white transition-opacity hover:opacity-70">Studio</a>
+                    <a href="index-niche.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Medical</a>
+                    <a href="services.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Expertise</a>
+                    <a href="dashboard-client.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Portal</a>
+                    
+                    <div class="flex items-center gap-4 border-l border-slate-200 dark:border-slate-800 pl-6">
+                        <button id="theme-toggle" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">
+                            <i class="ph ph-moon text-lg dark:hidden block"></i>
+                            <i class="ph ph-sun text-lg hidden dark:block"></i>
+                        </button>
+                        <a href="contact.html" class="bg-black text-white dark:bg-white dark:text-black px-5 py-2 rounded-full hover:scale-105 transition-transform font-semibold">
+                            Inquire
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <button id="theme-toggle-mobile" class="text-slate-500">
+                        <i class="ph ph-moon text-xl dark:hidden block"></i>
+                        <i class="ph ph-sun text-xl hidden dark:block"></i>
+                    </button>
+                    <button id="mobile-menu-btn" class="text-2xl p-2 focus:outline-none">
+                        <i class="ph ph-list"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Stark Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-[95vh]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="max-w-2xl">
+                    <p class="text-sm font-medium tracking-widest text-slate-400 uppercase mb-6 hero-text-anim">Visual Science Studio</p>
+                    <h1 class="text-6xl md:text-7xl lg:text-8xl font-heading font-bold leading-[1.1] mb-8 hero-text-anim text-balance">
+                        Clarity in <br>Complexity.
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-500 dark:text-slate-400 mb-10 hero-text-anim max-w-lg font-light leading-relaxed">
+                        Precision-crafted medical and biological illustrations for researchers who demand absolute accuracy without compromising on aesthetic brilliance.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 hero-text-anim">
+                        <a href="portfolio.html" class="bg-black text-white dark:bg-white dark:text-black px-8 py-4 rounded-full font-medium text-center hover-lift flex items-center justify-center gap-2">
+                            View Selected Works
+                        </a>
+                        <a href="contact.html" class="btn-outline px-8 py-4 rounded-full font-medium text-center flex items-center justify-center">
+                            Discuss a Project
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative hero-graphic-anim">
+                    <div class="aspect-square rounded-[2.5rem] overflow-hidden relative shadow-2xl">
+                        <img src="assets/images/microscope_cell.png" alt="Cellular Illustration" class="w-full h-full object-cover scale-105 hover:scale-100 transition-transform duration-1000 ease-out">
+                        <div class="absolute inset-0 border border-black/5 dark:border-white/10 rounded-[2.5rem] pointer-events-none"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Refined Services -->
+    <section class="py-32 bg-white dark:bg-[#0a0a0a] border-t border-slate-100 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 scroll-fade-up">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold max-w-lg leading-tight">Disciplines of visualization.</h2>
+                <p class="text-slate-500 max-w-sm mt-6 md:mt-0 font-light">Translating raw data into compelling narratives across multiple scientific domains.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="glass-card p-10 rounded-3xl hover-lift scroll-fade-up group">
+                    <div class="mb-8 overflow-hidden rounded-2xl aspect-video bg-slate-100 dark:bg-slate-800">
+                        <img src="assets/images/medical_vector.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal">
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading mb-3">Clinical Anatomy</h4>
+                    <p class="text-slate-500 font-light mb-6">Surgical techniques, anatomical relationships, and medical devices rendered with perfect spatial accuracy.</p>
+                    <a href="service-details.html" class="text-black dark:text-white font-medium flex items-center gap-2 group-hover:gap-3 transition-all text-sm">
+                        Explore Discipline <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="glass-card p-10 rounded-3xl hover-lift scroll-fade-up group" style="transition-delay: 100ms;">
+                    <div class="mb-8 overflow-hidden rounded-2xl aspect-video bg-slate-100 dark:bg-slate-800">
+                        <img src="assets/images/biology_hero.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal">
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading mb-3">Molecular Biology</h4>
+                    <p class="text-slate-500 font-light mb-6">Protein structures, cellular environments, and metabolic pathways visualized at the nanometer scale.</p>
+                    <a href="service-details.html" class="text-black dark:text-white font-medium flex items-center gap-2 group-hover:gap-3 transition-all text-sm">
+                        Explore Discipline <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="glass-card p-10 rounded-3xl hover-lift scroll-fade-up group" style="transition-delay: 200ms;">
+                    <div class="mb-8 overflow-hidden rounded-2xl aspect-video bg-slate-100 dark:bg-slate-800 flex items-center justify-center border border-dashed border-slate-300 dark:border-slate-700">
+                        <i class="ph-light ph-book-open text-4xl text-slate-400"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading mb-3">Editorial Art</h4>
+                    <p class="text-slate-500 font-light mb-6">Conceptual cover art designed to elevate your research profile in top-tier journals like Nature and Cell.</p>
+                    <a href="service-details.html" class="text-black dark:text-white font-medium flex items-center gap-2 group-hover:gap-3 transition-all text-sm">
+                        Explore Discipline <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Comparison / Interactive (Clean) -->
+    <section class="py-32 bg-slate-50 dark:bg-[#111]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 scroll-fade-up">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6">From sketch to reality.</h2>
+                <p class="text-slate-500 font-light">Experience the transformation. Slide to compare the initial compositional sketch with the final 3D rendered output.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto comparison-slider scroll-fade-up bg-black aspect-video relative">
+                <!-- Using same image as placeholder, but in a real scenario these would be different -->
+                <img src="assets/images/biology_hero.png" alt="Final" class="absolute inset-0">
+                <div class="comparison-overlay">
+                    <img src="assets/images/biology_hero.png" alt="Sketch" class="grayscale contrast-125 brightness-75 w-[200%] max-w-none">
+                </div>
+                <div class="comparison-handle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Clean Testimonials -->
+    <section class="py-32 bg-white dark:bg-darkBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="scroll-fade-up">
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-8">Trusted by institutions worldwide.</h2>
+                    <p class="text-slate-500 font-light mb-8">Our commitment to scientific validity and aesthetic perfection has made us the partner of choice for leading research facilities.</p>
+                    <div class="flex gap-8 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                        <!-- Logos would go here -->
+                        <span class="font-heading font-bold text-xl">Harvard Med</span>
+                        <span class="font-heading font-bold text-xl">MIT Bio</span>
+                        <span class="font-heading font-bold text-xl">Max Planck</span>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="glass-card p-8 rounded-2xl scroll-fade-up">
+                        <p class="text-lg font-light leading-relaxed mb-6">"The visual clarity provided by SciIllustrate completely solved our textbook's formatting issues. The surgical steps have never looked so pristine."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+                            <div>
+                                <p class="font-bold text-sm">Elena Rodriguez</p>
+                                <p class="text-xs text-slate-500">Editor-in-Chief, MedPress</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Stark CTA -->
+    <section class="py-32 bg-black dark:bg-white text-white dark:text-black">
+        <div class="max-w-4xl mx-auto px-4 text-center scroll-fade-up">
+            <h2 class="text-5xl md:text-7xl font-heading font-bold mb-8">Ready to visualize?</h2>
+            <p class="text-xl text-slate-400 dark:text-slate-500 font-light mb-12 max-w-2xl mx-auto">Elevate your research with illustrations that demand attention.</p>
+            
+            <a href="contact.html" class="bg-white text-black dark:bg-black dark:text-white px-10 py-5 rounded-full font-bold text-lg hover:scale-105 transition-transform inline-block">
+                Start a Conversation
+            </a>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="bg-white dark:bg-darkBg py-12 border-t border-slate-100 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="font-heading text-lg font-bold flex items-center gap-2">
+                <div class="w-4 h-4 rounded-full bg-black dark:bg-white flex items-center justify-center">
+                    <div class="w-1 h-1 rounded-full bg-white dark:bg-black"></div>
+                </div>
+                SciIllustrate
+            </div>
+            <div class="flex gap-6 text-sm text-slate-500">
+                <a href="dashboard-client.html" class="hover:text-black dark:hover:text-white transition-colors">Client Portal</a>
+                <a href="portfolio.html" class="hover:text-black dark:hover:text-white transition-colors">Works</a>
+                <a href="#" class="hover:text-black dark:hover:text-white transition-colors">Twitter</a>
+            </div>
+            <p class="text-sm text-slate-400">&copy; 2026 Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

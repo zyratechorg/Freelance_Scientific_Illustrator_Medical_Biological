@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Accuracy | SciIllustrate</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        accent: '#10b981', // Subtle emerald for medical
+                        darkBg: '#050505',
+                        lightBg: '#fcfcfc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-lightBg text-slate-900 dark:bg-darkBg dark:text-slate-100 transition-colors duration-400">
+
+    <!-- Minimalist Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-heading text-xl font-bold tracking-tight flex items-center gap-2">
+                        <div class="w-6 h-6 rounded-full border-2 border-black dark:border-white flex items-center justify-center">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                        </div>
+                        <span>Clinical<span class="text-accent">Illustrate</span></span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-10 text-sm font-medium">
+                    <a href="index.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Studio</a>
+                    <a href="index-niche.html" class="text-black dark:text-white transition-opacity hover:opacity-70">Medical</a>
+                    <a href="services.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Expertise</a>
+                    <a href="dashboard-client.html" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">Portal</a>
+                    
+                    <div class="flex items-center gap-4 border-l border-slate-200 dark:border-slate-800 pl-6">
+                        <button id="theme-toggle" class="text-slate-500 hover:text-black dark:hover:text-white transition-colors">
+                            <i class="ph ph-moon text-lg dark:hidden block"></i>
+                            <i class="ph ph-sun text-lg hidden dark:block"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex flex-col justify-center items-center text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <p class="text-accent font-bold tracking-widest uppercase mb-6 hero-text-anim text-sm">Peer-Reviewed Visuals</p>
+            <h1 class="text-6xl md:text-8xl font-heading font-bold leading-[1.1] mb-8 hero-text-anim text-balance">
+                Anatomical precision.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-500 mb-12 hero-text-anim max-w-2xl mx-auto font-light leading-relaxed">
+                Illustrations built from actual DICOM data and surgical references. Absolute accuracy for those who know the difference.
+            </p>
+            
+            <div class="relative w-full max-w-5xl mx-auto hero-graphic-anim mt-16 aspect-video rounded-3xl overflow-hidden shadow-2xl glass-card p-2 border border-slate-200 dark:border-white/10">
+                <img src="assets/images/medical_vector.png" alt="Anatomy" class="w-full h-full object-cover rounded-2xl">
+                <!-- Data Callouts (Clean style) -->
+                <div class="absolute top-1/4 left-1/4 bg-white dark:bg-black px-3 py-1 text-xs font-bold font-heading shadow-md rounded-full flex items-center gap-2 border border-slate-100 dark:border-slate-800">
+                    <span class="w-1.5 h-1.5 bg-accent rounded-full"></span> Arterial Map
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verification Process -->
+    <section class="py-32 bg-slate-50 dark:bg-[#111] border-y border-slate-100 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-20 scroll-fade-up">The standard of validation.</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+                <!-- Connecting line -->
+                <div class="hidden md:block absolute top-6 left-1/8 right-1/8 h-px bg-slate-200 dark:bg-slate-800 z-0"></div>
+                
+                <div class="relative z-10 scroll-fade-up">
+                    <div class="w-12 h-12 bg-white dark:bg-black rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="ph-light ph-file-text text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Literature</h4>
+                    <p class="text-sm text-slate-500 font-light">Deep dive into current surgical texts and journals.</p>
+                </div>
+                
+                <div class="relative z-10 scroll-fade-up" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 bg-white dark:bg-black rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="ph-light ph-scan text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">DICOM</h4>
+                    <p class="text-sm text-slate-500 font-light">Extracting models directly from MRI/CT patient scans.</p>
+                </div>
+                
+                <div class="relative z-10 scroll-fade-up" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 bg-white dark:bg-black rounded-full border border-slate-200 dark:border-slate-700 flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="ph-light ph-users text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Consultation</h4>
+                    <p class="text-sm text-slate-500 font-light">Review rounds with attending surgeons and SMEs.</p>
+                </div>
+                
+                <div class="relative z-10 scroll-fade-up" style="transition-delay: 300ms;">
+                    <div class="w-12 h-12 bg-white dark:bg-black rounded-full border-2 border-accent flex items-center justify-center mx-auto mb-6 shadow-[0_0_15px_rgba(16,185,129,0.3)]">
+                        <i class="ph-bold ph-check text-xl text-accent"></i>
+                    </div>
+                    <h4 class="font-bold mb-2 text-accent">Sign-off</h4>
+                    <p class="text-sm text-slate-500 font-light">Final clinical approval before publication.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="py-32">
+        <div class="max-w-4xl mx-auto text-center scroll-fade-up">
+            <h2 class="text-4xl md:text-5xl font-heading font-bold mb-8">Discuss a clinical case.</h2>
+            <a href="contact.html" class="bg-black text-white dark:bg-white dark:text-black px-10 py-4 rounded-full font-bold transition-transform hover:scale-105 inline-block">Request Consultation</a>
+        </div>
+    </section>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

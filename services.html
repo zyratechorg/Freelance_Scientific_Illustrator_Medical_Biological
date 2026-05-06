@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | SciIllustrate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#06b6d4',
+                        secondary: '#3b82f6',
+                        darkBg: '#0f172a',
+                        lightBg: '#f8fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-lightBg text-slate-800 dark:bg-darkBg dark:text-slate-200 transition-colors duration-300">
+
+    <nav class="fixed w-full z-50 glass border-b border-white/10 h-20 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 w-full flex justify-between items-center">
+            <a href="index.html" class="font-heading text-2xl font-bold flex items-center gap-2">
+                <i class="ph ph-atom text-primary text-3xl"></i><span>Sci<span class="text-primary">Illustrate</span></span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+                <a href="services.html" class="text-primary font-medium transition-colors">Services</a>
+                <a href="pricing.html" class="hover:text-primary transition-colors">Pricing</a>
+                <button id="theme-toggle" class="p-2"><i class="ph ph-moon dark:hidden block"></i><i class="ph ph-sun hidden dark:block"></i></button>
+                <a href="contact.html" class="bg-primary hover:bg-cyan-400 text-white px-6 py-2 rounded-full">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-32 pb-20 text-center max-w-4xl mx-auto px-4">
+        <h1 class="text-5xl font-heading font-bold mb-6 hero-text-anim">Our Expertise</h1>
+        <p class="text-xl text-slate-600 dark:text-slate-400 hero-text-anim">Comprehensive visual solutions tailored for the scientific and medical communities.</p>
+    </div>
+
+    <!-- 1. Services Grid -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <a href="service-details.html" class="glass-card p-8 rounded-3xl hover-lift group block">
+                <i class="ph-duotone ph-heartbeat text-5xl text-primary mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-2xl font-heading font-bold mb-4">Medical Illustration</h3>
+                <p class="text-slate-600 dark:text-slate-400 mb-4">Surgical step-by-steps, anatomical charts, and patient education materials.</p>
+                <span class="text-primary font-bold">View Details &rarr;</span>
+            </a>
+            <a href="service-details.html" class="glass-card p-8 rounded-3xl hover-lift group block">
+                <i class="ph-duotone ph-microscope text-5xl text-secondary mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-2xl font-heading font-bold mb-4">Cellular & Molecular</h3>
+                <p class="text-slate-600 dark:text-slate-400 mb-4">Visualizing complex molecular pathways, protein structures, and microbiology.</p>
+                <span class="text-secondary font-bold">View Details &rarr;</span>
+            </a>
+            <a href="service-details.html" class="glass-card p-8 rounded-3xl hover-lift group block">
+                <i class="ph-duotone ph-book-open text-5xl text-purple-500 mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-2xl font-heading font-bold mb-4">Editorial & Journal Covers</h3>
+                <p class="text-slate-600 dark:text-slate-400 mb-4">Striking cover art designed to get your research noticed by top publications.</p>
+                <span class="text-purple-500 font-bold">View Details &rarr;</span>
+            </a>
+            <a href="service-details.html" class="glass-card p-8 rounded-3xl hover-lift group block">
+                <i class="ph-duotone ph-cube text-5xl text-emerald-500 mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-2xl font-heading font-bold mb-4">3D Medical Animation</h3>
+                <p class="text-slate-600 dark:text-slate-400 mb-4">Dynamic animations illustrating mechanisms of action (MoA) for pharmaceuticals.</p>
+                <span class="text-emerald-500 font-bold">View Details &rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. Detailed Offerings List -->
+    <section class="py-24 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-heading font-bold mb-12 text-center">What We Deliver</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <h4 class="font-bold mb-2">Vector Graphics</h4>
+                    <p class="text-sm text-slate-500">Infinitely scalable EPS/SVG files perfect for print textbooks and large-scale posters.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2">3D Renders</h4>
+                    <p class="text-sm text-slate-500">High-resolution (4K+) TIFF/PNG renders utilizing physical-based rendering (PBR).</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2">Interactive Assets</h4>
+                    <p class="text-sm text-slate-500">Web-ready animations and interactive SVG diagrams for e-learning platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
