@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SciVista Portal</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body class="bg-lightBg text-secondary dark:bg-darkBg dark:text-gray-200 transition-colors duration-300 antialiased selection:bg-primary selection:text-white min-h-screen flex flex-col">
+
+    <main class="min-h-screen flex items-center justify-center p-6 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full -z-10 overflow-hidden">
+            <div class="absolute -top-[10%] -right-[10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-[120px]"></div>
+            <div class="absolute -bottom-[10%] -left-[10%] w-[40%] h-[40%] bg-accent/5 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="w-full max-w-md" data-aos="fade-up">
+            <div class="glass-card p-8 md:p-12 rounded-[3rem] shadow-2xl border border-white/20 relative">
+                
+                <div class="text-center mb-10">
+                    <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                        <i class="ph ph-atom text-4xl text-primary animate-pulse-glow group-hover:scale-110 transition-transform"></i>
+                        <span class="font-heading font-bold text-2xl tracking-tight">Sci<span class="text-primary">Vista</span></span>
+                    </a>
+                    <h1 class="text-2xl font-bold font-heading mb-2">Researcher Portal</h1>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm">Sign in to manage your scientific illustrations</p>
+                </div>
+
+                <form action="dashboard.html" class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2 ml-1">Institutional Email</label>
+                        <div class="relative">
+                            <i class="ph ph-envelope absolute left-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                            <input type="email" placeholder="dr.smith@university.edu" class="w-full pl-12 pr-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2 ml-1">Password</label>
+                        <div class="relative">
+                            <i class="ph ph-lock-key absolute left-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                            <input type="password" placeholder="••••••••" class="w-full pl-12 pr-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between px-1">
+                        <div class="flex items-center gap-2">
+                            <input type="checkbox" id="remember" class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary accent-primary">
+                            <label for="remember" class="text-xs text-gray-600 dark:text-gray-400 font-medium">Keep me signed in</label>
+                        </div>
+                        <a href="#" class="text-xs font-bold text-primary hover:text-accent transition">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 mt-2 bg-primary text-white rounded-2xl font-bold hover:bg-accent transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2 group active:scale-[0.98]">
+                        Sign In <i class="ph ph-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-gray-100 dark:border-gray-800 text-center">
+                    <p class="text-xs font-bold uppercase tracking-[0.2em] text-gray-400 mb-6">Or continue with</p>
+                    <div class="flex justify-center gap-4">
+                        <a href="#" class="w-12 h-12 rounded-xl glass-card flex items-center justify-center hover:text-primary transition hover-lift text-xl"><i class="ph ph-google-logo"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-xl glass-card flex items-center justify-center hover:text-primary transition hover-lift text-xl"><i class="ph ph-apple-logo"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-xl glass-card flex items-center justify-center hover:text-primary transition hover-lift text-xl"><i class="ph ph-linkedin-logo"></i></a>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-8">
+                        New collaborator? <a href="signup.html" class="font-bold text-primary hover:text-accent transition">Create an account</a>
+                    </p>
+                </div>
+            </div>
+            
+            <p class="text-center mt-8 text-xs text-gray-400">
+                &copy; 2026 SciVista Illustration Studio. Protected by 256-bit AES encryption.
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

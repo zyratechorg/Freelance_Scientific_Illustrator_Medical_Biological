@@ -1,0 +1,9 @@
+/* 
+Dark Mode Specific Overrides
+Note: Most dark mode styling is handled by Tailwind's 'dark:' classes directly in the HTML.
+This file is for custom CSS overrides that apply only when the 'dark' class is present on the root element.
+*/
+
+.dark .custom-dark-overlay {
+    background: rgba(0, 0, 0, 0.5);
+}

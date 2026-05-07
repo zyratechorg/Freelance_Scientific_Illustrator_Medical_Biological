@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-science {
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.dark .glass-card {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #14B8A6;
+    border-radius: 10px;
+}
+.dark ::-webkit-scrollbar-thumb {
+    background-color: #06B6D4;
+}
+
+/* Magnetic CTA & Custom animations */
+.hover-lift {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.scientific-grid {
+    background-size: 40px 40px;
+    background-image: 
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+}
+
+.dark .scientific-grid {
+    background-image: 
+        linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+}
+
+/* SVG Animations */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes pulse-glow {
+    0% { filter: drop-shadow(0 0 5px rgba(20, 184, 166, 0.5)); }
+    50% { filter: drop-shadow(0 0 20px rgba(6, 182, 212, 0.8)); }
+    100% { filter: drop-shadow(0 0 5px rgba(20, 184, 166, 0.5)); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+    animation: float 6s ease-in-out 3s infinite;
+}
+
+.animate-pulse-glow {
+    animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Custom Cursor Glow */
+#cursor-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(6, 182, 212, 0) 70%);
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity 0.3s ease;
+}
+.dark #cursor-glow {
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.15) 0%, rgba(6, 182, 212, 0) 70%);
+}
+
+.content-wrapper {
+    position: relative;
+    z-index: 10;
+}
+
+/* Scroll to Top Button */
+#scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #14B8A6;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(20, 184, 166, 0.4);
+}
+
+#scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+#scroll-top:hover {
+    transform: translateY(-5px);
+    background: #06B6D4;
+    box-shadow: 0 8px 25px rgba(6, 182, 212, 0.5);
+}
+
+/* RTL Support Global */
+[dir="rtl"] {
+    font-family: 'Inter', sans-serif; /* You might want an Arabic font here, but Inter is okay for now */
+}
+
+[dir="rtl"] .ph-arrow-right {
+    transform: rotate(180deg);
+}
+
+[dir="rtl"] #scroll-top {
+    right: auto;
+    left: 30px;
+}
+
+/* Footer Link Hover & Highlight Effect */
+.footer-link-effect {
+    position: relative;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.footer-link-effect::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -2px;
+    left: 0;
+    background-color: #14B8A6;
+    transition: width 0.3s ease;
+}
+
+.footer-link-effect:hover,
+.footer-link-effect.active {
+    color: #14B8A6 !important;
+    transform: translateX(5px);
+}
+
+.footer-link-effect:hover::after,
+.footer-link-effect.active::after {
+    width: 100%;
+}
+
+[dir="rtl"] .footer-link-effect:hover,
+[dir="rtl"] .footer-link-effect.active {
+    transform: translateX(-5px);
+}
+
+[dir="rtl"] .footer-link-effect::after {
+    left: auto;
+    right: 0;
+}
+
+/* Navigation Link Hover & Highlight Effect */
+.nav-link-effect {
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.nav-link-effect::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #14B8A6;
+    transition: width 0.3s ease;
+}
+
+.nav-link-effect:hover {
+    color: #14B8A6;
+}
+
+.nav-link-effect:hover::after {
+    width: 100%;
+}
+
+/* Active Highlight */
+.nav-link-effect.active {
+    color: #14B8A6;
+}
+
+.nav-link-effect.active::after {
+    width: 100%;
+}
+
+[dir="rtl"] .nav-link-effect::after {
+    left: auto;
+    right: 0;
+}
+
+/* Navigation Utility Button Effect */
+.nav-btn-effect {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    border: 1px solid rgba(20, 184, 166, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn-effect:hover {
+    border-color: #14B8A6;
+    background-color: rgba(20, 184, 166, 0.1);
+    box-shadow: 0 0 15px rgba(20, 184, 166, 0.3);
+    transform: translateY(-2px);
+}
+
+.nav-btn-effect.active-utility {
+    border-color: #14B8A6 !important;
+    background-color: rgba(20, 184, 166, 0.15) !important;
+    box-shadow: 0 0 10px rgba(20, 184, 166, 0.2);
+}

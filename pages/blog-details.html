@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article | SciVista</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body class="bg-lightBg text-secondary dark:bg-darkBg dark:text-gray-200 transition-colors duration-300 antialiased selection:bg-primary selection:text-white">
+
+    <header class="fixed w-full z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 z-50">
+                <i class="ph ph-atom text-3xl text-primary animate-pulse-glow"></i>
+            <span class="font-heading font-bold text-xl tracking-tight">Sci<span class="text-primary">Vista</span></span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="index.html" class="nav-link-effect transition">Home</a>
+                <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
+                <a href="about.html" class="nav-link-effect transition">About</a>
+                <a href="services.html" class="nav-link-effect transition">Services</a>
+                <a href="blog.html" class="nav-link-effect transition">Blog</a>
+                <a href="contact.html" class="nav-link-effect transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-4 z-50">
+                <!-- RTL Toggle -->
+                <button id="rtl-toggle" class="nav-btn-effect px-3 h-10 rounded-xl text-[10px] font-bold font-science border border-gray-200 dark:border-gray-800 flex items-center justify-center transition-all" title="Toggle RTL/LTR">
+                    RTL
+                </button>
+                
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="nav-btn-effect w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center transition-all" title="Toggle Dark/Light Mode">
+                    <i id="theme-toggle-dark-icon" class="ph ph-moon text-xl hidden"></i>
+                    <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
+                </button>
+                
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="login.html" class="px-5 py-2 text-sm font-bold border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition">Login</a>
+                    <a href="dashboard.html" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-accent transition shadow-lg shadow-primary/20">Dashboard</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-lightBg/95 dark:bg-darkBg/95 backdrop-blur-lg flex-col items-center justify-center gap-6 text-2xl font-heading z-40">
+            <a href="index.html" class="nav-link-effect transition">Home</a>
+            <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
+            <a href="about.html" class="nav-link-effect transition">About</a>
+            <a href="services.html" class="nav-link-effect transition">Services</a>
+            <a href="blog.html" class="nav-link-effect transition">Blog</a>
+            <a href="contact.html" class="nav-link-effect transition">Contact</a>
+<div class="flex flex-col gap-4 mt-4 w-64">
+    <a href="login.html" class="w-full py-4 text-center border border-primary text-primary rounded-2xl font-bold text-lg">Login</a>
+    <a href="dashboard.html" class="w-full py-4 text-center bg-primary text-white rounded-2xl font-bold text-lg shadow-xl shadow-primary/20">Dashboard</a>
+</div>
+        </div>
+    </header>
+
+    <main class="relative pt-32 pb-24">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-12">
+            
+            <!-- Main Column (Sections 1, 2, 4) -->
+            <div class="lg:col-span-2">
+                
+                <!-- 1. Article Header -->
+                <section class="mb-12" data-aos="fade-up">
+                    <a href="blog.html" class="text-sm text-primary mb-6 inline-flex items-center gap-2 hover:underline"><i class="ph ph-arrow-left"></i> Back to Journal</a>
+                    
+                    <div class="flex items-center gap-4 text-xs text-gray-500 mb-6 font-science uppercase tracking-wider">
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-bold">Neuroscience</span>
+                        <span>May 12, 2026</span>
+                        <span class="w-1 h-1 rounded-full bg-gray-300 dark:bg-gray-700"></span>
+                        <span>8 Min Read</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-6xl font-bold font-heading mb-8 leading-tight">Visualizing Synaptic Plasticity: Challenges & Solutions</h1>
+                    
+                    <div class="flex items-center justify-between border-y border-gray-200 dark:border-gray-800 py-6 mb-10">
+                        <div class="flex items-center gap-4">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=100" alt="Author" class="w-12 h-12 rounded-full object-cover">
+                            <div>
+                                <h5 class="font-bold font-heading">Dr. Elena Rostova</h5>
+                                <p class="text-xs text-gray-500">Lead Scientific Illustrator</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-2 text-xl text-gray-400">
+                            <a href="#" class="hover:text-primary transition"><i class="ph ph-twitter-logo"></i></a>
+                            <a href="#" class="hover:text-primary transition"><i class="ph ph-linkedin-logo"></i></a>
+                            <a href="#" class="hover:text-primary transition"><i class="ph ph-link"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="w-full aspect-[21/9] rounded-3xl overflow-hidden shadow-2xl mb-12">
+                        <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&q=80&w=1200" alt="Synapse illustration" class="w-full h-full object-cover">
+                    </div>
+                </section>
+
+                <!-- 2. Main Content -->
+                <section class="prose prose-lg dark:prose-invert max-w-none prose-headings:font-heading prose-headings:font-bold prose-a:text-primary hover:prose-a:text-accent mb-16" data-aos="fade-up">
+                    <p class="lead text-xl text-gray-600 dark:text-gray-300 font-light mb-8">
+                        The depiction of synaptic transmission is a staple in neurobiological illustration. However, representing the dynamic, transient nature of plasticity—specifically Long-Term Potentiation (LTP)—presents unique conceptual hurdles.
+                    </p>
+                    
+                    <h3>The Problem of Scale and Time</h3>
+                    <p>
+                        When creating the cover art for <em>Nature Neuroscience</em>, the primary directive was to show the insertion of AMPA receptors into the post-synaptic density. The challenge? Capturing an event that happens at the nanoscale over milliseconds, while keeping the broader context of the dendritic spine recognizable.
+                    </p>
+                    
+                    <div class="my-10 glass-card p-6 rounded-2xl border-l-4 border-primary">
+                        <p class="m-0 italic font-light">"The illustration must be instantly recognizable as a synapse to a layperson, yet structurally rigorous enough to withstand the scrutiny of a molecular neurobiologist."</p>
+                    </div>
+
+                    <h3>Our 3D Approach</h3>
+                    <p>
+                        We utilized Cinema4D coupled with data imported from the Protein Data Bank (PDB). By using actual crystallographic structures for the AMPA and NMDA receptors, we established immediate scientific validity. 
+                    </p>
+                    <ul>
+                        <li><strong>Step 1:</strong> Import PDB files (e.g., PDB ID: 3KG2 for AMPA).</li>
+                        <li><strong>Step 2:</strong> Simplify the mesh using custom Python scripts to reduce polygon count without losing the characteristic "Y" shape.</li>
+                        <li><strong>Step 3:</strong> Apply a glass-like subsurface scattering material to the lipid bilayer to give depth and realism.</li>
+                    </ul>
+
+                    <h3>The Final Polish</h3>
+                    <p>
+                        In post-production (Photoshop), we added the subtle bioluminescence—the "glow" of calcium ions entering the channel. This isn't strictly literal, as ions don't glow, but it serves as an essential visual metaphor for electrical activity and cellular signaling.
+                    </p>
+                </section>
+
+                <!-- 4. Comments/CTA -->
+                <section class="border-t border-gray-200 dark:border-gray-800 pt-12" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold font-heading mb-8">Discussion</h3>
+                    
+                    <div class="glass-card p-8 rounded-3xl mb-12">
+                        <h4 class="font-bold mb-4">Leave a Comment</h4>
+                        <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:outline-none focus:border-primary mb-4" placeholder="Share your thoughts or ask a question about the technique..."></textarea>
+                        <button class="px-6 py-2 bg-primary text-white rounded-lg font-bold hover:bg-accent transition">Post Comment</button>
+                    </div>
+
+                    <!-- Promo CTA -->
+                    <div class="bg-gradient-to-r from-primary/10 to-accent/10 p-8 rounded-3xl text-center border border-primary/20">
+                        <h4 class="text-xl font-bold font-heading mb-2">Need a complex mechanism visualized?</h4>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-6">Our studio specializes in translating dense molecular data into stunning visual assets.</p>
+                        <a href="contact.html" class="px-6 py-3 bg-primary text-white rounded-full font-bold hover:bg-accent transition inline-block">Discuss Your Project</a>
+                    </div>
+                </section>
+                
+            </div>
+
+            <!-- 3. Sidebar + Related Posts -->
+            <aside class="lg:col-span-1 space-y-12" data-aos="fade-left">
+                <!-- Search -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <h4 class="font-bold font-heading mb-4">Search Journal</h4>
+                    <div class="relative">
+                        <input type="text" placeholder="Search..." class="w-full px-4 py-3 rounded-lg bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 focus:outline-none focus:border-primary">
+                        <i class="ph ph-magnifying-glass absolute right-4 top-3.5 text-gray-400 text-xl"></i>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <h4 class="font-bold font-heading mb-4 border-b border-gray-200 dark:border-gray-700 pb-2">Categories</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="flex justify-between text-gray-600 dark:text-gray-400 hover:text-primary transition"><span>Neuroscience</span> <span class="bg-gray-100 dark:bg-gray-800 px-2 rounded text-xs font-bold py-0.5">12</span></a></li>
+                        <li><a href="#" class="flex justify-between text-gray-600 dark:text-gray-400 hover:text-primary transition"><span>Cell Biology</span> <span class="bg-gray-100 dark:bg-gray-800 px-2 rounded text-xs font-bold py-0.5">8</span></a></li>
+                        <li><a href="#" class="flex justify-between text-gray-600 dark:text-gray-400 hover:text-primary transition"><span>Software Tech</span> <span class="bg-gray-100 dark:bg-gray-800 px-2 rounded text-xs font-bold py-0.5">15</span></a></li>
+                        <li><a href="#" class="flex justify-between text-gray-600 dark:text-gray-400 hover:text-primary transition"><span>Anatomy</span> <span class="bg-gray-100 dark:bg-gray-800 px-2 rounded text-xs font-bold py-0.5">6</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Related Posts -->
+                <div>
+                    <h4 class="font-bold font-heading mb-6 text-xl">Related Articles</h4>
+                    <div class="space-y-6">
+                        <a href="#" class="flex gap-4 group">
+                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=200" alt="Thumb" class="w-20 h-20 rounded-xl object-cover">
+                            <div>
+                                <h5 class="font-bold text-sm group-hover:text-primary transition leading-tight mb-2">The Aesthetic of Oncology: Balancing Beauty</h5>
+                                <p class="text-xs text-gray-500 font-science">April 28, 2026</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex gap-4 group">
+                            <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&q=80&w=200" alt="Thumb" class="w-20 h-20 rounded-xl object-cover">
+                            <div>
+                                <h5 class="font-bold text-sm group-hover:text-primary transition leading-tight mb-2">Mastering Cell Membrane Rendering in Cinema4D</h5>
+                                <p class="text-xs text-gray-500 font-science">April 15, 2026</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="bg-white dark:bg-darkBg border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <i class="ph ph-atom text-3xl text-primary"></i>
+                <span class="font-heading font-bold text-2xl">Sci<span class="text-primary">Vista</span></span>
+                </a>
+                <p class="text-gray-500 dark:text-gray-400 max-w-sm mb-6">Bridging the gap between complex science and compelling visual narratives.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-twitter-logo text-xl"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-linkedin-logo text-xl"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-instagram-logo text-xl"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold font-heading mb-6">Contact</h4>
+                <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
+                    <li class="flex items-center gap-3"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
+                    <li class="flex items-center gap-3"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
+                    <li class="flex items-center gap-3"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold font-heading mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-gray-500 dark:text-gray-400">
+                    <li><a href="index.html" class="footer-link-effect">Home 1</a></li>
+                    <li></li>
+                    <li><a href="about.html" class="footer-link-effect">About</a></li>
+                    <li><a href="blog.html" class="footer-link-effect">Blog</a></li>
+                    <li><a href="contact.html" class="footer-link-effect">Contact</a></li>
+                    <li><a href="pricing.html" class="footer-link-effect">Pricing</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-primary transition">Privacy Policy</a>
+                <a href="#" class="hover:text-primary transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

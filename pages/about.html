@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body class="bg-lightBg text-secondary dark:bg-darkBg dark:text-gray-200 transition-colors duration-300 antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation (Simplified for brevity) -->
+    <header class="fixed w-full z-50 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 z-50">
+                <i class="ph ph-atom text-3xl text-primary animate-pulse-glow"></i>
+            <span class="font-heading font-bold text-xl tracking-tight">Sci<span class="text-primary">Vista</span></span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="index.html" class="nav-link-effect transition">Home</a>
+                <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
+                <a href="about.html" class="nav-link-effect active transition">About</a>
+                <a href="services.html" class="nav-link-effect transition">Services</a>
+                <a href="blog.html" class="nav-link-effect transition">Blog</a>
+                <a href="contact.html" class="nav-link-effect transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-4 z-50">
+                <!-- RTL Toggle -->
+                <button id="rtl-toggle" class="nav-btn-effect px-3 h-10 rounded-xl text-[10px] font-bold font-science border border-gray-200 dark:border-gray-800 flex items-center justify-center transition-all" title="Toggle RTL/LTR">
+                    RTL
+                </button>
+                
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="nav-btn-effect w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center transition-all" title="Toggle Dark/Light Mode">
+                    <i id="theme-toggle-dark-icon" class="ph ph-moon text-xl hidden"></i>
+                    <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
+                </button>
+                
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="login.html" class="px-5 py-2 text-sm font-bold border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition">Login</a>
+                    <a href="dashboard.html" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-accent transition shadow-lg shadow-primary/20">Dashboard</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden fixed top-0 left-0 w-full h-screen bg-lightBg/95 dark:bg-darkBg/95 backdrop-blur-lg flex-col items-center justify-center gap-6 text-2xl font-heading z-40">
+            <a href="index.html" class="nav-link-effect transition">Home</a>
+            <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
+            <a href="about.html" class="nav-link-effect active transition">About</a>
+            <a href="services.html" class="nav-link-effect transition">Services</a>
+            <a href="blog.html" class="nav-link-effect transition">Blog</a>
+            <a href="contact.html" class="nav-link-effect transition">Contact</a>
+<div class="flex flex-col gap-4 mt-4 w-64">
+    <a href="login.html" class="w-full py-4 text-center border border-primary text-primary rounded-2xl font-bold text-lg">Login</a>
+    <a href="dashboard.html" class="w-full py-4 text-center bg-primary text-white rounded-2xl font-bold text-lg shadow-xl shadow-primary/20">Dashboard</a>
+</div>
+        </div>
+    </header>
+
+    <main class="relative pt-24">
+        <!-- 1. About the Illustrator -->
+        <section class="py-24 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-primary/5 dark:bg-primary/10 rounded-l-[100px] -z-10"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <img src="../assets/images/team/elena-rostova.png" alt="Dr. Elena Rostova" class="w-full aspect-[4/5] object-cover rounded-3xl shadow-2xl glass-card p-2">
+                </div>
+                <div data-aos="fade-left">
+                    <p class="text-primary font-science uppercase tracking-widest text-sm mb-4">The Artist & Scientist</p>
+                    <h1 class="text-4xl md:text-6xl font-bold font-heading mb-6">Dr. Elena Rostova</h1>
+                    <p class="text-xl text-gray-600 dark:text-gray-400 mb-6 font-light">Ph.D. in Cellular Biology, turned professional scientific illustrator. Translating complex data into intuitive visual narratives.</p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8">
+                        With over 10 years of laboratory experience and a lifelong passion for digital art, I bridge the gap between rigorous scientific research and compelling visual communication. My work has graced the covers of Nature, Science, and Cell, helping researchers communicate their breakthroughs with absolute precision and aesthetic elegance.
+                    </p>
+                    
+                    <div class="flex items-center gap-6 pt-6 border-t border-gray-200 dark:border-gray-800">
+                        <div class="text-center">
+                            <h4 class="text-3xl font-bold font-heading text-primary">150+</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Publications</p>
+                        </div>
+                        <div class="text-center border-l border-gray-200 dark:border-gray-800 pl-6">
+                            <h4 class="text-3xl font-bold font-heading text-primary">12</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Journal Covers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Mission & Scientific Accuracy -->
+        <section class="py-24 bg-gray-50 dark:bg-gray-900/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-5xl font-bold font-heading mb-4">Our Core Philosophy</h2>
+                    <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Where artistic luxury meets uncompromising scientific validity.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1 space-y-8" data-aos="fade-right">
+                        <div class="glass-card p-8 rounded-3xl flex gap-6 hover-lift">
+                            <div class="w-16 h-16 rounded-full bg-primary/20 text-primary flex items-center justify-center text-3xl shrink-0"><i class="ph ph-target"></i></div>
+                            <div>
+                                <h3 class="text-xl font-bold font-heading mb-2">Absolute Precision</h3>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm">We don't just draw; we interpret data. Every scale, proportion, and interaction is fact-checked against current literature and your specific research data.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card p-8 rounded-3xl flex gap-6 hover-lift">
+                            <div class="w-16 h-16 rounded-full bg-accent/20 text-accent flex items-center justify-center text-3xl shrink-0"><i class="ph ph-palette"></i></div>
+                            <div>
+                                <h3 class="text-xl font-bold font-heading mb-2">Aesthetic Luxury</h3>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm">Science deserves to be beautiful. We apply modern color theory, lighting models, and minimalist composition to make your figures stand out.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 relative" data-aos="zoom-in">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-primary/30 to-accent/30 rounded-full blur-[100px] -z-10"></div>
+                        <img src="../assets/images/lab-microscope.png" alt="Laboratory microscope" class="rounded-[40px] shadow-2xl border border-white/20">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Team/Collaboration -->
+        <section class="py-24 relative">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-3xl md:text-5xl font-bold font-heading mb-4">The Studio Network</h2>
+                        <p class="text-gray-600 dark:text-gray-400 max-w-2xl">A curated network of specialist illustrators, animators, and peer-reviewers.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Member 1 -->
+                    <div class="glass-card rounded-3xl overflow-hidden text-center group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="h-64 overflow-hidden">
+                            <img src="../assets/images/team/james-chen.png" alt="Dr. James Chen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl font-heading">Dr. James Chen</h4>
+                            <p class="text-accent text-sm mb-4">Molecular Animator</p>
+                            <p class="text-sm text-gray-500">Specializes in 3D protein folding animations and pathway visualization.</p>
+                        </div>
+                    </div>
+                    <!-- Member 2 -->
+                    <div class="glass-card rounded-3xl overflow-hidden text-center group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="h-64 overflow-hidden">
+                            <img src="../assets/images/team/sarah-ahmed.png" alt="Sarah Ahmed" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl font-heading">Sarah Ahmed</h4>
+                            <p class="text-primary text-sm mb-4">Medical Illustrator</p>
+                            <p class="text-sm text-gray-500">Board-certified medical illustrator focusing on surgical and anatomical plates.</p>
+                        </div>
+                    </div>
+                    <!-- Member 3 -->
+                    <div class="glass-card rounded-3xl overflow-hidden text-center group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="h-64 overflow-hidden">
+                            <img src="../assets/images/team/michael-ross.png" alt="Michael Ross" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl font-heading">Michael Ross</h4>
+                            <p class="text-accent text-sm mb-4">Data Viz Specialist</p>
+                            <p class="text-sm text-gray-500">Transforms complex datasets into intuitive, beautiful infographics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Testimonials + Achievements -->
+        <section class="py-24 bg-primary/5 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div data-aos="fade-right">
+                        <h2 class="text-3xl md:text-5xl font-bold font-heading mb-6">Global Recognition</h2>
+                        <p class="text-gray-600 dark:text-gray-400 mb-8">Honored to be recognized by leading scientific communities for excellence in visual communication.</p>
+                        
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-4">
+                                <i class="ph-fill ph-medal text-2xl text-yellow-500"></i>
+                                <span class="font-medium">Vizzies Award Winner (NSF)</span>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <i class="ph-fill ph-certificate text-2xl text-primary"></i>
+                                <span class="font-medium">AMI Award of Excellence</span>
+                            </li>
+                            <li class="flex items-center gap-4">
+                                <i class="ph-fill ph-book-bookmark text-2xl text-accent"></i>
+                                <span class="font-medium">Featured in 'Science Illustration Today'</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Single Large Testimonial -->
+                    <div class="glass-card p-10 md:p-14 rounded-[3rem] relative" data-aos="fade-left">
+                        <i class="ph-fill ph-quotes text-6xl text-primary/20 absolute top-8 left-8"></i>
+                        <p class="text-xl md:text-2xl font-light italic leading-relaxed relative z-10 mb-8 mt-6">
+                            "Working with SciVista completely changed how our lab presents data. The illustrations are not only stunning but immediately convey the mechanism of action to both experts and laymen alike."
+                        </p>
+                        <div class="flex items-center gap-4">
+                            <img src="../assets/images/team/client-robert.png" alt="Dr. Robert Chen" class="w-16 h-16 rounded-full object-cover">
+                            <div>
+                                <h5 class="font-bold font-heading text-lg">Dr. Robert Chen</h5>
+                                <p class="text-sm text-gray-500">Director of Oncology, Stanford Medicine</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-darkBg border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <i class="ph ph-atom text-3xl text-primary"></i>
+                <span class="font-heading font-bold text-2xl">Sci<span class="text-primary">Vista</span></span>
+                </a>
+                <p class="text-gray-500 dark:text-gray-400 max-w-sm mb-6">Bridging the gap between complex science and compelling visual narratives.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-twitter-logo text-xl"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-linkedin-logo text-xl"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-instagram-logo text-xl"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold font-heading mb-6">Contact</h4>
+                <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
+                    <li class="flex items-center gap-3"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
+                    <li class="flex items-center gap-3"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
+                    <li class="flex items-center gap-3"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold font-heading mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-gray-500 dark:text-gray-400">
+                    <li><a href="index.html" class="footer-link-effect">Home 1</a></li>
+                    <li></li>
+                    <li><a href="about.html" class="footer-link-effect active">About</a></li>
+                    <li><a href="blog.html" class="footer-link-effect">Blog</a></li>
+                    <li><a href="contact.html" class="footer-link-effect">Contact</a></li>
+                    <li><a href="pricing.html" class="footer-link-effect">Pricing</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-primary transition">Privacy Policy</a>
+                <a href="#" class="hover:text-primary transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
