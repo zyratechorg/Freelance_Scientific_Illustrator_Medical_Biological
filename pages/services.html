@@ -22,7 +22,7 @@
             </a>
             
             <!-- Desktop Menu -->
-            <nav class="hidden md:flex items-center gap-8 font-medium">
+            <nav class="hidden lg:flex items-center gap-8 font-medium">
                 <a href="../index.html" class="nav-link-effect transition">Home</a>
                 <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
                 <a href="about.html" class="nav-link-effect transition">About</a>
@@ -43,13 +43,13 @@
                     <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
                 </button>
                 
-                <div class="hidden md:flex items-center gap-3">
+                <div class="hidden lg:flex items-center gap-3">
                     <a href="login.html" class="px-5 py-2 text-sm font-bold border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition">Login</a>
                     <a href="dashboard.html" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-accent transition shadow-lg shadow-primary/20">Dashboard</a>
                 </div>
                 
                 <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
+                <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
                     <i class="ph ph-list"></i>
                 </button>
             </div>
@@ -82,58 +82,76 @@
             <div class="max-w-7xl mx-auto px-6">
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- Service 1 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-primary transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-book-open"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-bg">
+                            <img src="../assets/images/services/journal-covers.png" alt="Journal Covers">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Journal Covers</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Eye-catching, conceptually rich artwork designed specifically to meet the dimensions and aesthetic standards of major scientific journals.</p>
-                        <a href="service-details.html" class="text-primary font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Journal Covers</h3>
+                            <p>Eye-catching, conceptually rich artwork designed specifically to meet the dimensions and aesthetic standards of major scientific journals.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                     <!-- Service 2 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-accent transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
-                        <div class="w-16 h-16 rounded-2xl bg-accent/10 text-accent flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-presentation-chart"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-bg">
+                            <img src="../assets/images/services/grant-proposals.png" alt="Grant Proposals">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Grant Proposals</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Clear, explanatory diagrams that simplify complex methodologies, increasing the impact and clarity of your funding applications.</p>
-                        <a href="service-details.html" class="text-accent font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Grant Proposals</h3>
+                            <p>Clear, explanatory diagrams that simplify complex methodologies, increasing the impact and clarity of your funding applications.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                     <!-- Service 3 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-primary transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="300">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-video-camera"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-bg">
+                            <img src="../assets/images/services/animation-3d.png" alt="2D/3D Animation">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">2D/3D Animation</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Dynamic molecular interactions and cellular processes brought to life through smooth, medically accurate animations.</p>
-                        <a href="service-details.html" class="text-primary font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">2D/3D Animation</h3>
+                            <p>Dynamic molecular interactions and cellular processes brought to life through smooth, medically accurate animations.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                     <!-- Service 4 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-accent transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="400">
-                        <div class="w-16 h-16 rounded-2xl bg-accent/10 text-accent flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-book-bookmark"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-bg">
+                            <img src="../assets/images/services/textbook-illust.png" alt="Textbook Illustration">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Textbook Illustration</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Comprehensive sets of educational diagrams ensuring stylistic consistency across entire chapters or books.</p>
-                        <a href="service-details.html" class="text-accent font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Textbook Illustration</h3>
+                            <p>Comprehensive sets of educational diagrams ensuring stylistic consistency across entire chapters or books.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                     <!-- Service 5 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-primary transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="500">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-chart-line-up"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="500">
+                        <div class="card-bg">
+                            <img src="../assets/images/services/data-viz.png" alt="Data Visualization">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Data Visualization</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Transforming raw spreadsheets and statistical outputs into intuitive, aesthetically pleasing charts and infographics.</p>
-                        <a href="service-details.html" class="text-primary font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Data Visualization</h3>
+                            <p>Transforming raw spreadsheets and statistical outputs into intuitive, aesthetically pleasing charts and infographics.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                     <!-- Service 6 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group border-t-4 border-t-transparent hover:border-t-accent transition-all duration-300 text-center flex flex-col h-full" data-aos="fade-up" data-aos-delay="600">
-                        <div class="w-16 h-16 rounded-2xl bg-accent/10 text-accent flex items-center justify-center text-3xl mb-6 mx-auto">
-                            <i class="ph ph-stethoscope"></i>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="600">
+                        <div class="card-bg">
+                            <img src="../assets/images/categories/device_illust.png" alt="Surgical Plates">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Surgical Plates</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">Step-by-step illustrations of surgical techniques, optimized for clarity and anatomical accuracy.</p>
-                        <a href="service-details.html" class="text-accent font-medium text-sm flex items-center justify-center gap-1 group-hover:gap-2 transition-all mt-auto">Learn More <i class="ph ph-arrow-right"></i></a>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Surgical Plates</h3>
+                            <p>Step-by-step illustrations of surgical techniques, optimized for clarity and anatomical accuracy.</p>
+                            <a href="service-details.html" class="learn-more-btn">Learn More <i class="ph ph-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -149,28 +167,37 @@
 
                 <div class="grid md:grid-cols-3 gap-8">
                     <!-- Point 1 -->
-                    <div class="glass-card p-10 rounded-3xl text-center hover-lift group" data-aos="fade-up" data-aos-delay="100">
-                        <i class="ph ph-microscope text-5xl text-primary mb-6 mx-auto group-hover:scale-110 transition-transform"></i>
-                        <h3 class="text-2xl font-bold font-heading mb-4">Scientific Rigor</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-                            Every illustration begins with a deep dive into the literature, ensuring absolute truth to current scientific consensus and data.
-                        </p>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-bg">
+                            <img src="../assets/images/lab-microscope.png" alt="Scientific Rigor">
+                        </div>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Scientific Rigor</h3>
+                            <p>Every illustration begins with a deep dive into the literature, ensuring absolute truth to current scientific consensus and data.</p>
+                        </div>
                     </div>
                     <!-- Point 2 -->
-                    <div class="glass-card p-10 rounded-3xl text-center hover-lift group" data-aos="fade-up" data-aos-delay="200">
-                        <i class="ph ph-arrows-counter-clockwise text-5xl text-accent mb-6 mx-auto group-hover:rotate-180 transition-transform duration-700"></i>
-                        <h3 class="text-2xl font-bold font-heading mb-4">Iterative Review</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-                            Collaborative feedback loops at every stage of the process, from initial sketch to final medically-accurate rendering.
-                        </p>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-bg">
+                            <img src="../assets/images/cell-membrane-review.png" alt="Iterative Review">
+                        </div>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Iterative Review</h3>
+                            <p>Collaborative feedback loops at every stage of the process, from initial sketch to final medically-accurate rendering.</p>
+                        </div>
                     </div>
                     <!-- Point 3 -->
-                    <div class="glass-card p-10 rounded-3xl text-center hover-lift group" data-aos="fade-up" data-aos-delay="300">
-                        <i class="ph ph-file-svg text-5xl text-primary mb-6 mx-auto group-hover:scale-110 transition-transform"></i>
-                        <h3 class="text-2xl font-bold font-heading mb-4">Vector Delivery</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-                            Crystal clear, scalable vector files delivered in multiple formats to meet all journal and publication requirements.
-                        </p>
+                    <div class="service-card group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-bg">
+                            <img src="../assets/images/molecular-dynamics.png" alt="Vector Delivery">
+                        </div>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-heading">Vector Delivery</h3>
+                            <p>Crystal clear, scalable vector files delivered in multiple formats to meet all journal and publication requirements.</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -283,9 +310,9 @@
             <div>
                 <h4 class="font-bold font-heading mb-6">Contact</h4>
                 <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
-                    <li class="flex items-center gap-3"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
                 </ul>
             </div>
             <div>

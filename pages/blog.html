@@ -22,7 +22,7 @@
             </a>
             
             <!-- Desktop Menu -->
-            <nav class="hidden md:flex items-center gap-8 font-medium">
+            <nav class="hidden lg:flex items-center gap-8 font-medium">
                 <a href="../index.html" class="nav-link-effect transition">Home</a>
                 <a href="home-2.html" class="nav-link-effect transition">Home 2</a>
                 <a href="about.html" class="nav-link-effect transition">About</a>
@@ -43,13 +43,13 @@
                     <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
                 </button>
                 
-                <div class="hidden md:flex items-center gap-3">
+                <div class="hidden lg:flex items-center gap-3">
                     <a href="login.html" class="px-5 py-2 text-sm font-bold border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition">Login</a>
                     <a href="dashboard.html" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-accent transition shadow-lg shadow-primary/20">Dashboard</a>
                 </div>
                 
                 <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
+                <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
                     <i class="ph ph-list"></i>
                 </button>
             </div>
@@ -98,21 +98,21 @@
         <!-- 2. Scientific Categories -->
         <section class="mb-16 border-y border-gray-200 dark:border-gray-800 py-12 bg-gray-50 dark:bg-gray-900/50">
             <div class="max-w-7xl mx-auto px-6" data-aos="fade-up">
-                <div class="flex flex-wrap items-center justify-center gap-4">
-                    <button class="px-6 py-2 rounded-full bg-primary text-white font-bold shadow-md">All Articles</button>
-                    <button class="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700">Case Studies</button>
-                    <button class="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700">Technique</button>
-                    <button class="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700">Industry News</button>
-                    <button class="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700">Anatomy</button>
+                <div class="flex flex-wrap items-center justify-center gap-4 filter-buttons">
+                    <button class="filter-btn px-6 py-2 rounded-full bg-primary text-white font-bold shadow-md active" data-filter="all">All Articles</button>
+                    <button class="filter-btn px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700" data-filter="case-study">Case Studies</button>
+                    <button class="filter-btn px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700" data-filter="technique">Technique</button>
+                    <button class="filter-btn px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700" data-filter="industry-news">Industry News</button>
+                    <button class="filter-btn px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium hover:bg-primary hover:text-white transition shadow-sm border border-gray-200 dark:border-gray-700" data-filter="anatomy">Anatomy</button>
                 </div>
             </div>
         </section>
 
         <!-- 3. Filterable Blog Grid -->
         <section class="max-w-7xl mx-auto px-6 mb-24">
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="flex flex-wrap justify-center gap-8 blog-grid">
                 <!-- Article 1 -->
-                <div class="glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
+                <div class="blog-item w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-2rem)] glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col" data-category="case-study" data-aos="fade-up" data-aos-delay="100">
                     <div class="h-64 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=800" alt="Blog 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute top-4 left-4 bg-white/90 dark:bg-darkBg/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-primary">Case Study</div>
@@ -125,7 +125,7 @@
                     </div>
                 </div>
                 <!-- Article 2 -->
-                <div class="glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
+                <div class="blog-item w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-2rem)] glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col" data-category="technique" data-aos="fade-up" data-aos-delay="200">
                     <div class="h-64 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&q=80&w=800" alt="Blog 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute top-4 left-4 bg-white/90 dark:bg-darkBg/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-accent">Technique</div>
@@ -138,7 +138,7 @@
                     </div>
                 </div>
                 <!-- Article 3 -->
-                <div class="glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col h-full" data-aos="fade-up" data-aos-delay="300">
+                <div class="blog-item w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-2rem)] glass-card rounded-3xl overflow-hidden hover-lift group flex flex-col" data-category="anatomy" data-aos="fade-up" data-aos-delay="300">
                     <div class="h-64 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&q=80&w=800" alt="Blog 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute top-4 left-4 bg-white/90 dark:bg-darkBg/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-primary">Anatomy</div>
@@ -194,9 +194,9 @@
             <div>
                 <h4 class="font-bold font-heading mb-6">Contact</h4>
                 <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
-                    <li class="flex items-center gap-3"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
                 </ul>
             </div>
             <div>

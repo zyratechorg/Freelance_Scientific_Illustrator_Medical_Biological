@@ -132,4 +132,50 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     });
+
+
+    // Blog Filtering Logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const blogItems = document.querySelectorAll('.blog-item');
+
+    if (filterButtons.length > 0 && blogItems.length > 0) {
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filterValue = btn.getAttribute('data-filter');
+
+                // Update active button styles
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'shadow-md', 'active');
+                    b.classList.add('bg-white', 'dark:bg-gray-800', 'text-gray-600', 'dark:text-gray-400', 'shadow-sm', 'border', 'border-gray-200', 'dark:border-gray-700');
+                });
+
+                btn.classList.add('bg-primary', 'text-white', 'shadow-md', 'active');
+                btn.classList.remove('bg-white', 'dark:bg-gray-800', 'text-gray-600', 'dark:text-gray-400', 'shadow-sm', 'border', 'border-gray-200', 'dark:border-gray-700');
+
+                // Filter items with GSAP
+                blogItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+
+                    if (filterValue === 'all' || filterValue === itemCategory) {
+                        gsap.to(item, {
+                            duration: 0.4,
+                            scale: 1,
+                            opacity: 1,
+                            display: 'flex',
+                            ease: 'power2.out'
+                        });
+                    } else {
+                        gsap.to(item, {
+                            duration: 0.3,
+                            scale: 0.9,
+                            opacity: 0,
+                            display: 'none',
+                            ease: 'power2.in'
+                        });
+                    }
+                });
+            });
+        });
+    }
 });
+
