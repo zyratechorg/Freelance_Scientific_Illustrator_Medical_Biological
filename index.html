@@ -31,7 +31,7 @@
             </a>
             
             <!-- Desktop Menu -->
-            <nav class="hidden md:flex items-center gap-8 font-medium">
+            <nav class="hidden lg:flex items-center gap-8 font-medium">
                 <a href="index.html" class="nav-link-effect active transition">Home</a>
                 <a href="pages/home-2.html" class="nav-link-effect transition">Home 2</a>
                 <a href="pages/about.html" class="nav-link-effect transition">About</a>
@@ -52,13 +52,13 @@
                     <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
                 </button>
                 
-                <div class="hidden md:flex items-center gap-3">
+                <div class="hidden lg:flex items-center gap-3">
                     <a href="pages/login.html" class="px-5 py-2 text-sm font-bold border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition">Login</a>
                     <a href="pages/dashboard.html" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-accent transition shadow-lg shadow-primary/20">Dashboard</a>
                 </div>
                 
                 <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
+                <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center justify-center text-2xl transition-all">
                     <i class="ph ph-list"></i>
                 </button>
             </div>
@@ -137,38 +137,51 @@
                 
                 <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                     <!-- Category 1 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group text-center" data-aos="fade-up" data-aos-delay="100">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform mx-auto">
-                            <i class="ph ph-bone"></i>
+                    <div class="category-card rounded-3xl group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-bg">
+                            <img src="assets/images/categories/anatomy_illust.png" alt="Human Anatomy">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Human Anatomy</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400">Detailed anatomical diagrams for medical textbooks and surgical guides.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-bold font-heading">Human Anatomy</h3>
+                            <p>Detailed anatomical diagrams for medical textbooks and surgical guides.</p>
+                        </div>
                     </div>
                     <!-- Category 2 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group text-center" data-aos="fade-up" data-aos-delay="200">
-                        <div class="w-16 h-16 rounded-2xl bg-accent/10 text-accent flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform mx-auto">
-                            <i class="ph ph-microscope"></i>
+                    <div class="category-card rounded-3xl group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-bg">
+                            <img src="assets/images/categories/cell_illust.png" alt="Cell Biology">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Cell Biology</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400">High-resolution molecular and cellular interactions and pathways.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-bold font-heading">Cell Biology</h3>
+                            <p>High-resolution molecular and cellular interactions and pathways.</p>
+                        </div>
                     </div>
                     <!-- Category 3 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group text-center" data-aos="fade-up" data-aos-delay="300">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform mx-auto">
-                            <i class="ph ph-flask"></i>
+                    <div class="category-card rounded-3xl group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-bg">
+                            <img src="assets/images/categories/histology_illust.png" alt="Histology">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Histology</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400">Microscopic tissue structures mapped with precise color coding.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-bold font-heading">Histology</h3>
+                            <p>Microscopic tissue structures mapped with precise color coding.</p>
+                        </div>
                     </div>
                     <!-- Category 4 -->
-                    <div class="glass-card p-8 rounded-3xl hover-lift group text-center" data-aos="fade-up" data-aos-delay="400">
-                        <div class="w-16 h-16 rounded-2xl bg-accent/10 text-accent flex items-center justify-center text-3xl mb-6 group-hover:scale-110 transition-transform mx-auto">
-                            <i class="ph ph-heartbeat"></i>
+                    <div class="category-card rounded-3xl group" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-bg">
+                            <img src="assets/images/categories/device_illust.png" alt="Medical Devices">
                         </div>
-                        <h3 class="text-xl font-bold font-heading mb-3">Medical Devices</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400">Clear, patent-ready line drawings of biomedical equipment.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h3 class="font-bold font-heading">Medical Devices</h3>
+                            <p>Clear, patent-ready line drawings of biomedical equipment.</p>
+                        </div>
                     </div>
                 </div>
+
             </div>
         </section>
 
@@ -181,37 +194,57 @@
                     <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">From raw data and rough sketches to polished, publication-ready masterpieces.</p>
                 </div>
 
-                <div class="relative">
-                    <!-- Connecting Line -->
-                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gradient-to-r from-primary/10 via-primary to-primary/10 -translate-y-1/2 -z-10"></div>
-                    
-                    <div class="grid md:grid-cols-4 gap-8">
-                        <!-- Step 1 -->
-                        <div class="relative glass-card p-6 rounded-3xl text-center" data-aos="fade-up" data-aos-delay="100">
-                            <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold text-xl mx-auto mb-4 relative z-10 shadow-[0_0_15px_rgba(20,184,166,0.5)]">1</div>
-                            <h4 class="font-bold text-lg mb-2">Research</h4>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Reviewing literature and data for maximum scientific accuracy.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="workflow-card rounded-3xl group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="step-number">1</div>
+                        <div class="card-bg">
+                            <img src="assets/images/research_bg.png" alt="Research">
                         </div>
-                        <!-- Step 2 -->
-                        <div class="relative glass-card p-6 rounded-3xl text-center" data-aos="fade-up" data-aos-delay="200">
-                            <div class="w-12 h-12 rounded-full bg-darkBg dark:bg-white text-white dark:text-darkBg flex items-center justify-center font-bold text-xl mx-auto mb-4 relative z-10 border-2 border-gray-200 dark:border-gray-800">2</div>
-                            <h4 class="font-bold text-lg mb-2">Sketch</h4>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Drafting composition and flow for client approval.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h4 class="font-bold font-heading">Research</h4>
+                            <p>Reviewing literature and data for maximum scientific accuracy.</p>
                         </div>
-                        <!-- Step 3 -->
-                        <div class="relative glass-card p-6 rounded-3xl text-center" data-aos="fade-up" data-aos-delay="300">
-                            <div class="w-12 h-12 rounded-full bg-darkBg dark:bg-white text-white dark:text-darkBg flex items-center justify-center font-bold text-xl mx-auto mb-4 relative z-10 border-2 border-gray-200 dark:border-gray-800">3</div>
-                            <h4 class="font-bold text-lg mb-2">Review</h4>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Interactive feedback via our client portal.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="workflow-card rounded-3xl group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="step-number">2</div>
+                        <div class="card-bg">
+                            <img src="assets/images/sketch_bg.png" alt="Sketch">
                         </div>
-                        <!-- Step 4 -->
-                        <div class="relative glass-card p-6 rounded-3xl text-center" data-aos="fade-up" data-aos-delay="400">
-                            <div class="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center font-bold text-xl mx-auto mb-4 relative z-10 shadow-[0_0_15px_rgba(6,182,212,0.5)]">4</div>
-                            <h4 class="font-bold text-lg mb-2">Publication</h4>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Delivering high-res, print and web-ready final files.</p>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h4 class="font-bold font-heading">Sketch</h4>
+                            <p>Drafting composition and flow for client approval.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="workflow-card rounded-3xl group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="step-number">3</div>
+                        <div class="card-bg">
+                            <img src="assets/images/review_bg.png" alt="Review">
+                        </div>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h4 class="font-bold font-heading">Review</h4>
+                            <p>Interactive feedback via our client portal.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="workflow-card rounded-3xl group" data-aos="fade-up" data-aos-delay="400">
+                        <div class="step-number">4</div>
+                        <div class="card-bg">
+                            <img src="assets/images/publication_bg.png" alt="Publication">
+                        </div>
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <h4 class="font-bold font-heading">Publication</h4>
+                            <p>Delivering high-res, print and web-ready final files.</p>
                         </div>
                     </div>
                 </div>
+
             </div>
         </section>
 
@@ -303,9 +336,9 @@
             <div>
                 <h4 class="font-bold font-heading mb-6">Contact</h4>
                 <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
-                    <li class="flex items-center gap-3"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
-                    <li class="flex items-center gap-3"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
+                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
                 </ul>
             </div>
             <div>
