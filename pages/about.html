@@ -224,46 +224,132 @@
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-white dark:bg-darkBg border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 mb-12">
-            <div class="col-span-1 md:col-span-2">
-                <a href="#" class="flex items-center gap-2 mb-6">
-                    <i class="ph ph-atom text-3xl text-primary"></i>
-                <span class="font-heading font-bold text-2xl">Sci<span class="text-primary">Vista</span></span>
-                </a>
-                <p class="text-gray-500 dark:text-gray-400 max-w-sm mb-6">Bridging the gap between complex science and compelling visual narratives.</p>
-                <div class="flex gap-4">
-                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-twitter-logo text-xl"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-linkedin-logo text-xl"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition hover-lift"><i class="ph ph-instagram-logo text-xl"></i></a>
+        <!-- Footer -->
+    <footer class="relative overflow-hidden bg-slate-50 dark:bg-darkBg border-t border-slate-200 dark:border-slate-800/80 pt-20 pb-10 transition-colors duration-300">
+        <!-- Subtle background glow to add a touch of high-end aesthetics -->
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="absolute -bottom-40 -right-40 w-96 h-96 bg-accent/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <!-- Newsletter / CTA Top Row -->
+            <div class="pb-16 mb-16 border-b border-slate-200 dark:border-slate-800/60 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+                <div class="max-w-lg">
+                    <span class="text-xs font-bold font-science text-primary uppercase tracking-widest bg-primary/10 px-3 py-1 rounded-full dark:bg-primary/20">Newsletter</span>
+                    <h3 class="text-2xl md:text-3xl font-bold font-heading mt-3 text-secondary dark:text-white leading-tight">Subscribe to Visual Science</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-2">Get the latest insights, molecular breakthroughs, and design breakdown cases straight to your inbox.</p>
+                </div>
+                <div class="w-full lg:w-auto shrink-0">
+                    <form class="flex flex-col sm:flex-row gap-3 w-full sm:max-w-md">
+                        <div class="relative flex-1 sm:w-80">
+                            <i class="ph ph-envelope-simple text-slate-400 dark:text-slate-500 text-lg absolute left-4 top-1/2 -translate-y-1/2"></i>
+                            <input type="email" required placeholder="Enter your academic/work email" class="w-full pl-11 pr-4 py-3.5 text-sm rounded-2xl bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-800 focus:outline-none focus:border-primary dark:focus:border-primary focus:ring-2 focus:ring-primary/20 transition duration-300 text-secondary dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500">
+                        </div>
+                        <button type="submit" class="px-6 py-3.5 bg-primary hover:bg-accent text-white font-bold text-sm rounded-2xl transition duration-300 hover:shadow-lg hover:shadow-primary/20 active:scale-95 flex items-center justify-center gap-2 whitespace-nowrap">
+                            Subscribe <i class="ph ph-paper-plane-tilt"></i>
+                        </button>
+                    </form>
                 </div>
             </div>
-            <div>
-                <h4 class="font-bold font-heading mb-6">Contact</h4>
-                <ul class="space-y-3 text-gray-500 dark:text-gray-400 text-sm">
-                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-envelope text-primary"></i> hello@scivista.com</li>
-                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-phone text-primary"></i> +1 (555) 000-0000</li>
-                    <li class="flex items-center gap-3 whitespace-nowrap"><i class="ph ph-map-pin text-primary"></i> New York, NY</li>
-                </ul>
+
+            <!-- Main Column Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 pb-16">
+                <!-- Column 1: Brand details -->
+                <div class="lg:col-span-4 space-y-6">
+                    <a href="../index.html" class="flex items-center gap-2 group w-fit">
+                        <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition duration-500">
+                            <i class="ph ph-atom text-2xl animate-pulse-glow"></i>
+                        </div>
+                        <span class="font-heading font-bold text-2xl text-secondary dark:text-white">Sci<span class="text-primary">Vista</span></span>
+                    </a>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm">
+                        Bridging the gap between complex science and compelling visual narratives with elegant biological models, medical diagrams, and precise structural visualizations.
+                    </p>
+                    
+                    <!-- Affiliations/Badges -->
+                    <div class="flex flex-wrap gap-2.5 pt-2">
+                        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-slate-100 dark:border-slate-800 text-[11px] font-medium text-slate-500 dark:text-slate-400 shadow-sm shadow-slate-100/50 dark:shadow-none">
+                            <i class="ph ph-shield-check text-primary"></i> AMI Member
+                        </div>
+                        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-slate-100 dark:border-slate-800 text-[11px] font-medium text-slate-500 dark:text-slate-400 shadow-sm shadow-slate-100/50 dark:shadow-none">
+                            <i class="ph ph-award text-accent"></i> NSF Vizzies
+                        </div>
+                        <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-slate-100 dark:border-slate-800 text-[11px] font-medium text-slate-500 dark:text-slate-400 shadow-sm shadow-slate-100/50 dark:shadow-none">
+                            <i class="ph ph-certificate text-yellow-500"></i> Board Certified
+                        </div>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="flex gap-3 pt-2">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 hover:bg-primary/5 transition duration-300 hover-lift shadow-sm shadow-slate-100/50 dark:shadow-none"><i class="ph ph-x-logo text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 hover:bg-primary/5 transition duration-300 hover-lift shadow-sm shadow-slate-100/50 dark:shadow-none"><i class="ph ph-linkedin-logo text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 hover:bg-primary/5 transition duration-300 hover-lift shadow-sm shadow-slate-100/50 dark:shadow-none"><i class="ph ph-instagram-logo text-lg"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 hover:bg-primary/5 transition duration-300 hover-lift shadow-sm shadow-slate-100/50 dark:shadow-none"><i class="ph ph-github-logo text-lg"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Specialized Services -->
+                <div class="lg:col-span-3 lg:pl-4 space-y-5">
+                    <h4 class="text-xs font-bold font-science text-slate-400 dark:text-slate-500 uppercase tracking-widest">Specialized Domains</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Human Anatomy</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Cellular & Molecular Biology</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Histology Tissue Mapping</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Medical Device Visualization</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> 3D Scientific Animations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Quick Links & Resources -->
+                <div class="lg:col-span-2 space-y-5">
+                    <h4 class="text-xs font-bold font-science text-slate-400 dark:text-slate-500 uppercase tracking-widest">Explore</h4>
+                    <ul class="space-y-3">
+                        <li><a href="../index.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Home</a></li>
+                        <li><a href="about.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> About Elena</a></li>
+                        <li><a href="services.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Services</a></li>
+                        <li><a href="pricing.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Pricing Plans</a></li>
+                        <li><a href="blog.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Editorial Blog</a></li>
+                        <li><a href="contact.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition duration-300 flex items-center gap-1 group"><i class="ph ph-caret-right text-xs text-transparent group-hover:text-primary transition-all duration-300 group-hover:translate-x-1"></i> Contact & Brief</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact & Availability -->
+                <div class="lg:col-span-3 space-y-5">
+                    <h4 class="text-xs font-bold font-science text-slate-400 dark:text-slate-500 uppercase tracking-widest">Connect</h4>
+                    
+                    <!-- Availability Status -->
+                    <div class="flex items-center gap-2 px-3 py-2 rounded-2xl bg-emerald-500/5 dark:bg-emerald-500/10 border border-emerald-500/10 dark:border-emerald-500/20 w-fit">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        <span class="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Available for new briefs</span>
+                    </div>
+
+                    <ul class="space-y-3.5 text-slate-500 dark:text-slate-400 text-sm">
+                        <li class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary shrink-0"><i class="ph ph-envelope-simple-open text-base"></i></div>
+                            <span class="truncate">hello@scivista.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary shrink-0"><i class="ph ph-phone text-base"></i></div>
+                            <span>+1 (555) 000-0000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary shrink-0"><i class="ph ph-map-pin text-base"></i></div>
+                            <span>New York, NY (EST Timezone)</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <div>
-                <h4 class="font-bold font-heading mb-6">Quick Links</h4>
-                <ul class="space-y-3 text-gray-500 dark:text-gray-400">
-                    <li><a href="../index.html" class="footer-link-effect">Home 1</a></li>
-                    <li><a href="home-2.html" class="footer-link-effect">Home 2</a></li>
-                    <li><a href="about.html" class="footer-link-effect active">About</a></li>
-                    <li><a href="blog.html" class="footer-link-effect">Blog</a></li>
-                    <li><a href="contact.html" class="footer-link-effect">Contact</a></li>
-                    <li><a href="pricing.html" class="footer-link-effect">Pricing</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-gray-200 dark:border-gray-800 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
-            <p>&copy; 2026 All rights reserved.</p>
-            <div class="flex gap-6">
-                <a href="#" class="hover:text-primary transition">Privacy Policy</a>
-                <a href="#" class="hover:text-primary transition">Terms of Service</a>
+
+            <!-- Bottom Row: Copyright / Legal -->
+            <div class="pt-8 border-t border-slate-200 dark:border-slate-800/80 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 dark:text-slate-500">
+                <p class="font-science">&copy; 2026 SciVista. All rights reserved. Precision medical & biological illustration.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-primary dark:hover:text-primary transition duration-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-primary dark:hover:text-primary transition duration-300">Terms of Service</a>
+                    <a href="#" class="hover:text-primary dark:hover:text-primary transition duration-300">Licensing Agreements</a>
+                </div>
             </div>
         </div>
     </footer>

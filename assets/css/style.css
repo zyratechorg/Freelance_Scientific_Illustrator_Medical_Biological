@@ -348,6 +348,7 @@ h1, h2, h3, h4, h5, h6, .font-heading {
     color: rgba(255, 255, 255, 0.85) !important;
     font-size: 0.9375rem;
     line-height: 1.5;
+    min-height: 5.75rem; /* Ensures identical baseline alignment for card titles */
 }
 
 /* Responsive adjustments for category cards */
@@ -443,6 +444,7 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 .workflow-card p {
     color: rgba(255, 255, 255, 0.85) !important;
     font-size: 0.9375rem;
+    min-height: 4.5rem; /* Ensures identical baseline alignment for step titles */
 }
 
 
@@ -516,6 +518,7 @@ h1, h2, h3, h4, h5, h6, .font-heading {
     color: rgba(255, 255, 255, 0.85) !important;
     font-size: 0.95rem;
     line-height: 1.6;
+    min-height: 5.5rem; /* Ensures identical baseline alignment for card headers */
 }
 
 .service-card .learn-more-btn {

@@ -49,7 +49,18 @@
                     <i class="ph ph-chat-centered-dots text-xl group-hover:scale-110 transition"></i>
                     <span class="font-medium">Messages</span>
                 </a>
-            <div class="p-6 border-t border-gray-100 dark:border-gray-800">
+            </nav>
+
+            <!-- User Profile Sidebar Card -->
+            <div class="mx-6 my-2 p-4 rounded-2xl bg-gray-50 dark:bg-gray-800/40 border border-gray-100 dark:border-gray-800/80 flex items-center gap-3 shadow-sm">
+                <img src="../assets/images/team/client-robert.png" alt="User Profile" class="w-10 h-10 rounded-xl object-cover border border-primary/20 shadow-sm shrink-0">
+                <div class="overflow-hidden">
+                    <h5 class="text-xs font-bold font-heading truncate text-secondary dark:text-white">Dr. Robert Chen</h5>
+                    <p class="text-[9px] text-gray-500 dark:text-gray-400 truncate">Stanford Medicine</p>
+                </div>
+            </div>
+
+            <div class="p-6 border-t border-gray-100 dark:border-gray-800 mt-auto">
                 <a href="login.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-red-500 hover:bg-red-50 dark:hover:bg-red-900/10 transition font-medium group">
                     <i class="ph ph-sign-out text-xl group-hover:-translate-x-1 transition"></i>
                     <span>Sign Out</span>
@@ -68,20 +79,22 @@
                         </button>
                         <h2 class="text-xl font-bold font-heading">Collaboration Dashboard</h2>
                     </div>
-                    <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-3">
                         <!-- RTL Toggle -->
-                        <button id="rtl-toggle" class="px-3 py-1 rounded-md text-xs font-bold font-science bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700" title="Toggle RTL/LTR">
+                        <button id="rtl-toggle" class="w-10 h-10 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-750 flex items-center justify-center text-[10px] font-bold font-science text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 transition-all" title="Toggle RTL/LTR">
                             RTL
                         </button>
                         
-                        <button class="p-2 rounded-lg bg-gray-50 dark:bg-gray-800 text-gray-500 relative">
-                            <i class="ph ph-bell text-xl"></i>
-                            <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full"></span>
-                        </button>
-
-                        <button id="theme-toggle" class="p-2 rounded-lg bg-gray-50 dark:bg-gray-800 text-gray-500">
+                        <!-- Theme Toggle -->
+                        <button id="theme-toggle" class="w-10 h-10 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-750 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 transition-all" title="Toggle Dark/Light Mode">
                             <i id="theme-toggle-dark-icon" class="ph ph-moon text-xl hidden"></i>
                             <i id="theme-toggle-light-icon" class="ph ph-sun text-xl hidden"></i>
+                        </button>
+                        
+                        <!-- Notifications -->
+                        <button class="w-10 h-10 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-750 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 transition-all relative" title="Notifications">
+                            <i class="ph ph-bell text-xl"></i>
+                            <span class="absolute top-2.5 right-2.5 w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
                         </button>
                     </div>
                 </div>
@@ -92,6 +105,26 @@
                     <div class="lg:col-span-2 space-y-12">
                         <!-- 1. Overview Section -->
                         <section id="view-overview" class="dashboard-view">
+                            <!-- Welcome Banner Card -->
+                            <div class="mb-8 p-6 sm:p-8 rounded-[2.5rem] bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-primary/10 relative overflow-hidden flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                                <div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+                                <div class="relative z-10 flex items-center gap-4">
+                                    <img src="../assets/images/team/client-robert.png" alt="Dr. Robert Chen" class="w-16 h-16 rounded-2xl object-cover border-2 border-primary/30 shadow-md shrink-0">
+                                    <div>
+                                        <span class="text-[10px] font-bold font-science text-primary uppercase tracking-widest bg-primary/10 px-2.5 py-0.5 rounded-full dark:bg-primary/20">Portal Access</span>
+                                        <h3 class="text-2xl font-bold font-heading mt-2 text-secondary dark:text-white">Welcome back, Dr. Robert Chen!</h3>
+                                        <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">We are currently drafting 4 custom scientific figures for your upcoming oncology publication.</p>
+                                    </div>
+                                </div>
+                                <div class="shrink-0 flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-primary/10 shadow-sm">
+                                    <span class="relative flex h-2 w-2">
+                                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                                    </span>
+                                    <div class="text-[10px] font-bold text-slate-600 dark:text-slate-300 font-science uppercase tracking-wider">Active Workspace</div>
+                                </div>
+                            </div>
+
                             <div class="flex items-center gap-3 mb-8">
                                 <div class="w-2 h-8 bg-primary rounded-full"></div>
                                 <h3 class="text-2xl font-bold font-heading">Project Overview</h3>
@@ -315,7 +348,7 @@
                             </div>
                             <div class="space-y-6">
                                 <div class="flex items-start gap-3">
-                                    <img src="../assets/images/team_sarah_ahmed_portrait_1778138761518.png" class="w-8 h-8 rounded-full border border-primary/20">
+                                    <img src="../assets/images/team/sarah-ahmed.png" class="w-8 h-8 rounded-full border border-primary/20">
                                     <div class="flex-1">
                                         <div class="flex justify-between items-baseline mb-1">
                                             <p class="text-[10px] font-bold">Sarah Ahmed</p>
