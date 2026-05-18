@@ -45,9 +45,10 @@
                     <i class="ph ph-download-simple text-xl group-hover:scale-110 transition"></i>
                     <span class="font-medium">Downloads</span>
                 </a>
-                <a href="#" class="nav-tab flex items-center gap-4 px-6 py-4 rounded-2xl transition group" data-view="view-messages">
+                <a href="#" class="nav-tab flex items-center gap-4 px-6 py-4 rounded-2xl transition group relative" data-view="view-messages">
                     <i class="ph ph-chat-centered-dots text-xl group-hover:scale-110 transition"></i>
                     <span class="font-medium">Messages</span>
+                    <span class="ml-auto w-6 h-6 rounded-full bg-primary text-[10px] text-white flex items-center justify-center font-bold">2</span>
                 </a>
             </nav>
 
@@ -72,14 +73,16 @@
         <main class="flex-1 lg:ml-64 min-h-screen">
             <!-- Top Header -->
             <header class="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 sticky top-0 z-40">
-                <div class="px-6 py-4 flex justify-between items-center">
-                    <div class="flex items-center gap-4">
-                        <button id="dashboard-menu-btn" class="lg:hidden p-2 rounded-lg bg-gray-50 dark:bg-gray-800 text-gray-500 text-2xl">
+                <div class="px-4 sm:px-6 py-4 flex justify-between items-center gap-3 sm:gap-4">
+                    <div class="flex items-center gap-2 sm:gap-4 min-w-0">
+                        <button id="dashboard-menu-btn" class="lg:hidden p-2 rounded-lg bg-gray-50 dark:bg-gray-800 text-gray-500 text-2xl shrink-0">
                             <i class="ph ph-list"></i>
                         </button>
-                        <h2 class="text-xl font-bold font-heading">Collaboration Dashboard</h2>
+                        <h2 class="text-lg sm:text-xl font-bold font-heading leading-tight">
+                            Collaboration <span class="block sm:inline">Dashboard</span>
+                        </h2>
                     </div>
-                    <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                         <!-- RTL Toggle -->
                         <button id="rtl-toggle" class="w-10 h-10 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-750 flex items-center justify-center text-[10px] font-bold font-science text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50 dark:hover:border-primary/50 transition-all" title="Toggle RTL/LTR">
                             RTL
@@ -106,17 +109,17 @@
                         <!-- 1. Overview Section -->
                         <section id="view-overview" class="dashboard-view">
                             <!-- Welcome Banner Card -->
-                            <div class="mb-8 p-6 sm:p-8 rounded-[2.5rem] bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-primary/10 relative overflow-hidden flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                            <div class="mb-8 p-6 sm:p-8 rounded-[2.5rem] bg-gradient-to-br from-primary/10 via-accent/5 to-transparent border border-primary/10 relative overflow-hidden flex flex-col xl:flex-row justify-between items-center gap-6">
                                 <div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
-                                <div class="relative z-10 flex items-center gap-4">
-                                    <img src="../assets/images/team/client-robert.png" alt="Dr. Robert Chen" class="w-16 h-16 rounded-2xl object-cover border-2 border-primary/30 shadow-md shrink-0">
-                                    <div>
+                                <div class="relative z-10 flex flex-col xl:flex-row items-center xl:items-start gap-4 xl:gap-6">
+                                    <img src="../assets/images/team/client-robert.png" alt="Dr. Robert Chen" class="w-16 h-16 rounded-2xl object-cover border-2 border-primary/30 shadow-md shrink-0 xl:mt-1">
+                                    <div class="text-center xl:text-left flex flex-col items-center xl:items-start">
                                         <span class="text-[10px] font-bold font-science text-primary uppercase tracking-widest bg-primary/10 px-2.5 py-0.5 rounded-full dark:bg-primary/20">Portal Access</span>
-                                        <h3 class="text-2xl font-bold font-heading mt-2 text-secondary dark:text-white">Welcome back, Dr. Robert Chen!</h3>
-                                        <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">We are currently drafting 4 custom scientific figures for your upcoming oncology publication.</p>
+                                        <h3 class="text-xl sm:text-2xl font-bold font-heading mt-2 text-secondary dark:text-white">Welcome back, Dr. Robert Chen!</h3>
+                                        <p class="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">We are currently drafting 4 custom scientific figures for your upcoming oncology publication.</p>
                                     </div>
                                 </div>
-                                <div class="shrink-0 flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-primary/10 shadow-sm">
+                                <div class="shrink-0 flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white dark:bg-darkCard border border-primary/10 shadow-sm self-center xl:self-auto">
                                     <span class="relative flex h-2 w-2">
                                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                                         <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
