@@ -15,7 +15,7 @@
 <body class="bg-lightBg text-secondary dark:bg-darkBg dark:text-gray-200 transition-colors duration-300 antialiased selection:bg-primary selection:text-white min-h-screen flex flex-col">
 
     <!-- Utility Toggles -->
-    <div class="fixed top-6 right-6 flex items-center gap-2 sm:gap-4 z-50">
+    <div class="relative lg:fixed top-0 right-0 lg:top-6 lg:right-6 flex justify-end items-center gap-2 sm:gap-4 p-4 lg:p-0 z-50 w-full lg:w-auto">
         <button id="rtl-toggle" class="nav-btn-effect px-4 h-10 rounded-xl text-xs font-bold font-science border border-gray-200 dark:border-gray-800 flex items-center justify-center transition-all bg-white/50 dark:bg-gray-900/50 backdrop-blur" title="Toggle RTL/LTR">
             RTL
         </button>
@@ -25,7 +25,7 @@
         </button>
     </div>
 
-    <main class="min-h-screen flex items-center justify-center p-6 relative overflow-hidden">
+    <main class="flex-1 flex items-center justify-center p-6 relative overflow-hidden">
         <!-- Background Elements -->
         <div class="absolute top-0 left-0 w-full h-full -z-10 overflow-hidden">
             <div class="absolute -top-[10%] -right-[10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-[120px]"></div>
@@ -44,15 +44,14 @@
                 </div>
 
                 <form action="dashboard.html" class="space-y-6">
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Full Name</label>
-                            <input type="text" placeholder="Dr. Sarah Ahmed" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
-                        </div>
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Institution / Lab</label>
-                            <input type="text" placeholder="MIT Media Lab" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
-                        </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Full Name</label>
+                        <input type="text" placeholder="Dr. Sarah Ahmed" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Institution / Lab</label>
+                        <input type="text" placeholder="MIT Media Lab" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
                     </div>
 
                     <div>
@@ -60,15 +59,14 @@
                         <input type="email" placeholder="s.ahmed@institution.org" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
                     </div>
 
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Create Password</label>
-                            <input type="password" placeholder="••••••••" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
-                        </div>
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Confirm Password</label>
-                            <input type="password" placeholder="••••••••" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
-                        </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Create Password</label>
+                        <input type="password" placeholder="••••••••" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Confirm Password</label>
+                        <input type="password" placeholder="••••••••" class="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 focus:outline-none focus:border-primary transition" required>
                     </div>
 
                     <div class="p-6 bg-primary/5 dark:bg-primary/10 rounded-2xl border border-primary/20">
@@ -80,7 +78,7 @@
                         </div>
                     </div>
 
-                    <button type="submit" class="w-full py-5 bg-primary text-white rounded-2xl font-bold hover:bg-accent transition-colors shadow-lg shadow-primary/20 text-lg">
+                    <button type="submit" class="w-full py-4 sm:py-5 bg-primary text-white rounded-2xl font-bold hover:bg-accent transition-all shadow-lg shadow-primary/20 text-sm sm:text-base md:text-lg px-4 flex items-center justify-center text-center">
                         Create Collaboration Account
                     </button>
                 </form>
